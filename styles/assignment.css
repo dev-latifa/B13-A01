@@ -1,0 +1,35 @@
+logo{
+    max-width: 139px;
+    margin-right: 346px;
+}
+
+nav{
+   max-width: 1600px;
+   margin: 0px auto;
+   display: flex;
+   justify-content:space-between;
+   align-items: center;
+}
+nav .Menu{
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    align-items: center;
+}
+nav .Menu a{
+    font-size: 16px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.btn{
+    background-color:#469165 ;
+    border: none;
+    margin-left: 346px;
+    padding:16px 12px ;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
